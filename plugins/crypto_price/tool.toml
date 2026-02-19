@@ -1,0 +1,15 @@
+name        = "crypto_price"
+description = "Get current cryptocurrency price and 24h change (Bitcoin, Ethereum, etc.) — no API key required"
+version     = "1.0.0"
+author      = "smartopol-ai"
+
+[run]
+command = "python3"
+script  = "run.py"
+timeout = 15
+
+[[input.params]]
+name        = "coin"
+type        = "string"
+description = "Coin ID as used by CoinGecko (e.g. 'bitcoin', 'ethereum', 'solana')"
+required    = true
